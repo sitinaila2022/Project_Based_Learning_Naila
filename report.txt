@@ -17,14 +17,14 @@ Jumlah file TXT : 21
      20 zip
 
 [UKURAN DIREKTORI TOTAL]
-204K	/home/sultang/project_sistem_operasi_naila
+204K	/home/nayo/project_sistem_operasi_naila
 
 [WC: Informasi README.md]
- 136  418 3766 /home/sultang/project_sistem_operasi_naila/README.md
+ 136  418 3766 /home/nayo/project_sistem_operasi_naila/README.md
 
 [DAFTAR FILE TERBARU]
 total 28
--rw-rw-r-- 1 sultang sultang  479 Nov 17 19:58 report.txt
-drwxrwxr-x 2 sultang sultang 4096 Nov 17 19:58 logs
-drwxrwxr-x 2 sultang sultang 4096 Nov 17 19:58 src
--rw-rw-r-- 1 sultang sultang 3766 Nov 17 19:57 README.md
+-rw-rw-r-- 1 nayo nayo  479 Nov 17 19:58 report.txt
+drwxrwxr-x 2 nayo nayo 4096 Nov 17 19:58 logs
+drwxrwxr-x 2 nayo nayo 4096 Nov 17 19:58 src
+-rw-rw-r-- 1 nayo nayo 3766 Nov 17 19:57 README.md
