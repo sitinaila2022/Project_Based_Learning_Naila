@@ -10,7 +10,7 @@ mengelola file dan membuat laporan otomatis.
 
 ## 📁 Struktur Direktori Proyek
 
-    project_sistem_operasi_putra/
+    project_sistem_operasi_naila/
     ├── src/
     │   └── main.sh
     ├── documents/
@@ -73,7 +73,7 @@ mengelola file dan membuat laporan otomatis.
 ## ▶️ Cara Menjalankan Script
 
  bash
-cd ~/project_sistem_operasi_putra
+cd ~/project_sistem_operasi_naila
 chmod +x src/main.sh
 ./src/main.sh
 
