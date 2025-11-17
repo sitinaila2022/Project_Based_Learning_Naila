@@ -1,0 +1,30 @@
+===== LAPORAN SISTEM FILE =====
+Tanggal: Mon Nov 17 07:58:55 PM WITA 2025
+
+[JUMLAH FILE PER FOLDER]
+Documents : 21
+Images : 20
+Archives : 20
+
+[PIPING: Jumlah file TXT]
+Jumlah file TXT : 21
+
+[SORT + UNIQ: Statistik Ekstensi File]
+     20 jpg
+      1 md
+      1 sh
+     22 txt
+     20 zip
+
+[UKURAN DIREKTORI TOTAL]
+204K	/home/sultang/project_sistem_operasi_naila
+
+[WC: Informasi README.md]
+ 136  418 3766 /home/sultang/project_sistem_operasi_naila/README.md
+
+[DAFTAR FILE TERBARU]
+total 28
+-rw-rw-r-- 1 sultang sultang  479 Nov 17 19:58 report.txt
+drwxrwxr-x 2 sultang sultang 4096 Nov 17 19:58 logs
+drwxrwxr-x 2 sultang sultang 4096 Nov 17 19:58 src
+-rw-rw-r-- 1 sultang sultang 3766 Nov 17 19:57 README.md
